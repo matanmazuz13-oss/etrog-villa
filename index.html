@@ -13,7 +13,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/photos/house.webp">
 <link rel="preload" as="font" type="font/woff2" href="fonts/young-serif-latin-400-normal.woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261224-133916">
+<link rel="stylesheet" href="css/style.css?v=20261224-154132">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -21,13 +21,13 @@
 <header class="head">
   <button class="burger" aria-label="תפריט" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
   <a class="brand" href="#top" aria-label="וילת אתרוג, לראש הדף"><span class="en">Etrog Villa</span></a>
-  <nav class="links" aria-label="ניווט ראשי"><a href="#yard">החצר</a><a href="#game">הוקי אוויר</a><a href="#house">הבית</a><a href="#rooms">החדרים</a><a href="#around">בסביבה</a><a href="#know">כדאי לדעת</a></nav>
+  <nav class="links" aria-label="ניווט ראשי"><a href="#yard">החצר</a><a href="#house">הבית</a><a href="#rooms">החדרים</a><a href="#around">בסביבה</a><a href="#know">כדאי לדעת</a></nav>
   <a class="btn" href="#contact" data-book aria-haspopup="dialog">בדיקת זמינות</a>
 </header>
 <div class="drawer" id="menu">
   <nav aria-label="תפריט">
     <button class="x round-x" aria-label="סגירת התפריט">×</button>
-    <a class="l" href="#yard">החצר</a><a class="l" href="#game">הוקי אוויר</a><a class="l" href="#house">הבית</a><a class="l" href="#rooms">החדרים</a><a class="l" href="#around">בסביבה</a><a class="l" href="#know">כדאי לדעת</a><a class="l" href="#gallery">תמונות</a>
+    <a class="l" href="#yard">החצר</a><a class="l" href="#house">הבית</a><a class="l" href="#rooms">החדרים</a><a class="l" href="#around">בסביבה</a><a class="l" href="#know">כדאי לדעת</a><a class="l" href="#gallery">תמונות</a>
     <a class="l" href="#contact">בדיקת זמינות</a>
     <div class="d-foot"><a data-wa="שלום, אשמח לפרטים על וילת אתרוג">הודעה בוואטסאפ</a><a data-tel dir="ltr">052-393-0066</a></div>
   </nav>
@@ -56,26 +56,25 @@
   </div>
 </section>
 
-<!-- הוקי אוויר: יש שולחן כזה בוילה, וכאן אפשר לשחק -->
-<section class="game" id="game">
-  <div class="wrap">
-    <div class="ga-top"><h2>הוקי אוויר</h2><p class="lead">בוילה מחכה שולחן אמיתי. כאן אפשר להתאמן: מזיזים את המחבט האדום, ומי שמגיע ראשון ל-5 מנצח.</p></div>
-    <div class="ah"><p class="score" aria-live="polite"><span>אתם <b class="s-me">0</b></span><span>הבית <b class="s-it">0</b></span></p>
-      <div class="ah-t"><canvas tabindex="0" role="img" aria-label="שולחן הוקי אוויר. אפשר לשחק בעכבר, באצבע או בחיצים"></canvas><button type="button" class="btn ah-go">משחקים</button></div></div>
-  </div>
-</section>
-
 <section class="house" id="house">
   <div class="wrap ho-1">
-    <div><h2>הבית</h2><p class="lead">סלון עם מערכת ישיבה וטלוויזיה חכמה בכבלים, ומטבח עם מקרר, כיריים, תנור, מיקרוגל, מדיח, בר מים ופינת קפה.</p></div>
+    <div><h2>הבית</h2><p class="lead">סלון עם מערכת ישיבה וטלוויזיה חכמה בכבלים, ומטבח עם מקרר, כיריים, תנור, מיקרוגל, מדיח, בר מים ופינת קפה. לילדים ולמבוגרים יש גם שולחן הוקי אוויר.</p></div>
     <button type="button" class="pic " data-open="above,hall-2,stairs" aria-label="הגדלה: שולחן האוכל מלמעלה"><img src="img/photos/above.webp" width="1200" height="900" alt="שולחן האוכל מלמעלה" loading=lazy></button>
   </div>
   <div class="ho-2"><button type="button" class="pic a" data-open="living,living-2,living-3" aria-label="הגדלה: הסלון עם קיר החלונות העגול"><img src="img/photos/living.webp" width="1200" height="900" alt="הסלון עם קיר החלונות העגול" loading=lazy></button><button type="button" class="pic b" data-open="kitchen,kitchen-2,kitchen-3" aria-label="הגדלה: המטבח"><img src="img/photos/kitchen.webp" width="1200" height="900" alt="המטבח" loading=lazy></button><button type="button" class="pic c" data-open="hall,hall-3" aria-label="הגדלה: פינת האוכל, והמטבח והסלון מאחוריה"><img src="img/photos/hall.webp" width="1200" height="900" alt="פינת האוכל, והמטבח והסלון מאחוריה" loading=lazy></button><button type="button" class="pic d" data-open="lounge,lounge-2,kitchen-4,nook" aria-label="הגדלה: פינת ישיבה נוספת"><img src="img/photos/lounge.webp" width="1200" height="900" alt="פינת ישיבה נוספת" loading=lazy></button></div>
 </section>
 
-<section class="rooms" id="rooms">
+<!-- תוכנית החדרים: לחיצה על חדר פותחת את התמונה שלו -->
+<section class="sleep" id="rooms">
   <div class="wrap">
-    <div class="ro-t"><h2>החדרים</h2><p class="lead">4 חדרי שינה, ובכל אחד מיטה זוגית ומיטת יחיד. בחדר הילדים יש מיטת מעבר, מיטת תינוק, משחקים ופינת החתלה.</p></div>
+    <div class="ro-t"><h2>איפה כולם ישנים</h2><p class="lead">4 חדרי שינה, ובכל אחד מיטה זוגית ומיטת יחיד. לילדים יש חדר משלהם. לחיצה על חדר פותחת את התמונה שלו.</p></div>
+    <div class="plan"><button type="button" class="rm " data-open="room"><span class="fl"><svg viewBox="0 0 240 264" aria-hidden="true"><path class="dr" d="M166 264v-46a46 46 0 0 1 46 46"/><rect class="wn" x="34" y="-9" width="70" height="11"/><g transform="translate(18 40) rotate(0 29.0 68.0)"><rect class="sh" x="3" y="6" width="58" height="136" rx="9"/><rect class="hb" x="-3" y="-7" width="64" height="15" rx="6"/><rect class="be" width="58" height="136" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h58v78a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h58v13H0z"/></g><rect class="wd" x="83" y="39" width="30" height="30" rx="5"/><circle class="la" cx="98" cy="54" r="9"/><g transform="translate(116 40) rotate(0 50.0 71.0)"><rect class="sh" x="3" y="6" width="100" height="142" rx="9"/><rect class="hb" x="-3" y="-7" width="106" height="15" rx="6"/><rect class="be" width="100" height="142" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><rect class="pi" x="54.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h100v84a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h100v13H0z"/></g></svg><i></i></span><b>חדר שינה</b><span class="tx">מיטה זוגית ומיטת יחיד</span></button><button type="button" class="rm " data-open="room-3"><span class="fl"><svg viewBox="0 0 240 264" aria-hidden="true"><path class="dr" d="M166 264v-46a46 46 0 0 1 46 46"/><rect class="wn" x="150" y="-9" width="66" height="11"/><g transform="translate(22 22) rotate(0 50.0 71.0)"><rect class="sh" x="3" y="6" width="100" height="142" rx="9"/><rect class="hb" x="-3" y="-7" width="106" height="15" rx="6"/><rect class="be" width="100" height="142" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><rect class="pi" x="54.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h100v84a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h100v13H0z"/></g><rect class="wd" x="128" y="23" width="30" height="30" rx="5"/><circle class="la" cx="143" cy="38" r="9"/><g transform="translate(164 22) rotate(0 29.0 68.0)"><rect class="sh" x="3" y="6" width="58" height="136" rx="9"/><rect class="hb" x="-3" y="-7" width="64" height="15" rx="6"/><rect class="be" width="58" height="136" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h58v78a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h58v13H0z"/></g></svg><i></i></span><b>חדר שינה</b><span class="tx">מיטה זוגית ומיטת יחיד</span></button><button type="button" class="rm " data-open="room-6"><span class="fl"><svg viewBox="0 0 240 264" aria-hidden="true"><path class="dr" d="M166 264v-46a46 46 0 0 1 46 46"/><g transform="translate(29 75) rotate(-90 50.0 71.0)"><rect class="sh" x="3" y="6" width="100" height="142" rx="9"/><rect class="hb" x="-3" y="-7" width="106" height="15" rx="6"/><rect class="be" width="100" height="142" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><rect class="pi" x="54.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h100v84a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h100v13H0z"/></g><rect class="ye" x="20" y="24" width="34" height="34" rx="5"/><g transform="translate(140 -22) rotate(90 29.0 64.0)"><rect class="sh" x="3" y="6" width="58" height="128" rx="9"/><rect class="hb" x="-3" y="-7" width="64" height="15" rx="6"/><rect class="be" width="58" height="128" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h58v70a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h58v13H0z"/></g><rect class="wd" x="214" y="122" width="18" height="58" rx="5"/></svg><i></i></span><b>חדר שינה</b><span class="tx">מיטה זוגית ומיטת יחיד</span></button><button type="button" class="rm " data-open="room-7,room-4"><span class="fl"><svg viewBox="0 0 240 264" aria-hidden="true"><path class="dr" d="M166 264v-46a46 46 0 0 1 46 46"/><rect class="wn" x="24" y="-9" width="60" height="11"/><g transform="translate(20 22) rotate(0 29.0 68.0)"><rect class="sh" x="3" y="6" width="58" height="136" rx="9"/><rect class="hb" x="-3" y="-7" width="64" height="15" rx="6"/><rect class="be" width="58" height="136" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h58v78a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h58v13H0z"/></g><g transform="translate(118 22) rotate(0 50.0 71.0)"><rect class="sh" x="3" y="6" width="100" height="142" rx="9"/><rect class="hb" x="-3" y="-7" width="106" height="15" rx="6"/><rect class="be" width="100" height="142" rx="8"/><rect class="pi" x="12.0" y="13" width="34.0" height="27" rx="8"/><rect class="pi" x="54.0" y="13" width="34.0" height="27" rx="8"/><path class="du" d="M0 50h100v84a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h100v13H0z"/></g><rect class="wd" x="83" y="23" width="30" height="30" rx="5"/><circle class="la" cx="98" cy="38" r="9"/><rect class="wd" x="16" y="206" width="76" height="24" rx="5"/></svg><i></i></span><b>חדר שינה</b><span class="tx">מיטה זוגית ומיטת יחיד</span></button><button type="button" class="rm k" data-open="kids,kids-2"><span class="fl"><svg viewBox="0 0 330 264" aria-hidden="true"><path class="dr" d="M256 264v-46a46 46 0 0 1 46 46"/><rect class="wn" x="150" y="-9" width="90" height="11"/><g transform="translate(28 40)"><rect class="sh" x="3" y="6" width="66" height="104" rx="7"/><rect class="be" width="66" height="104" rx="7"/><rect class="pi" x="13" y="12" width="40" height="20" rx="7"/><path class="du" d="M7 44h52v53H7z"/><path class="sl" d="M7 0v104M59 0v104M0 14h7M0 27h7M0 40h7M0 53h7M0 66h7M0 79h7M0 92h7M59 14h7M59 27h7M59 40h7M59 53h7M59 66h7M59 79h7M59 92h7"/></g><g transform="translate(126 26)"><g transform="translate(0 0) rotate(0 32.0 64.0)"><rect class="sh" x="3" y="6" width="64" height="128" rx="9"/><rect class="hb" x="-3" y="-7" width="70" height="15" rx="6"/><rect class="be" width="64" height="128" rx="8"/><rect class="pi" x="12.0" y="13" width="40.0" height="27" rx="8"/><path class="du" d="M0 50h64v70a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z"/><path class="fo" d="M0 50h64v13H0z"/></g><path class="sl" d="M-4 64v44M68 64v44"/></g><rect class="wd" x="236" y="20" width="70" height="40" rx="5"/><rect class="mt" x="244" y="26" width="54" height="28" rx="9"/><rect class="wd" x="288" y="82" width="26" height="132" rx="5"/><rect class="t0" x="292" y="87" width="18" height="17" rx="3"/><rect class="t1" x="292" y="108" width="18" height="17" rx="3"/><rect class="t2" x="292" y="129" width="18" height="17" rx="3"/><rect class="t0" x="292" y="150" width="18" height="17" rx="3"/><rect class="t1" x="292" y="171" width="18" height="17" rx="3"/><rect class="t2" x="292" y="192" width="18" height="17" rx="3"/><circle class="wd" cx="92" cy="206" r="29"/><circle class="t0" cx="46" cy="206" r="12"/><circle class="t1" cx="138" cy="206" r="12"/><circle class="t2" cx="84" cy="198" r="7"/><path class="t0" d="M96 208l12 4-9 9z"/></svg><i></i></span><b>חדר הילדים</b><span class="tx">מיטת מעבר, מיטת תינוק, משחקים ופינת החתלה</span></button></div>
+    <p class="pl-n">הציור מראה את המיטות והרהיטים, ולא את המידות.</p>
+  </div>
+</section>
+
+<section class="rooms" aria-label="תמונות של החדרים">
+  <div class="wrap">
     <div class="ro-g"><button type="button" class="pic a" data-open="room,room-7" aria-label="הגדלה: חדר שינה עם מיטה זוגית ומיטת יחיד"><img src="img/photos/room.webp" width="1200" height="900" alt="חדר שינה עם מיטה זוגית ומיטת יחיד" loading=lazy></button><button type="button" class="pic b" data-open="kids,kids-2" aria-label="הגדלה: חדר הילדים"><img src="img/photos/kids.webp" width="1200" height="900" alt="חדר הילדים" loading=lazy></button><button type="button" class="pic c" data-open="room-3,room-6" aria-label="הגדלה: חדר שינה עם מיטה נוספת"><img src="img/photos/room-3.webp" width="1200" height="900" alt="חדר שינה עם מיטה נוספת" loading=lazy></button><button type="button" class="pic d" data-open="room-2,room-4,room-5" aria-label="הגדלה: חדר שינה עם חדר רחצה"><img src="img/photos/room-2.webp" width="1200" height="900" alt="חדר שינה עם חדר רחצה" loading=lazy></button><button type="button" class="pic e" data-open="bath,bath-2,bath-3,bath-4" aria-label="הגדלה: חדר רחצה אדום ושחור"><img src="img/photos/bath.webp" width="1200" height="900" alt="חדר רחצה אדום ושחור" loading=lazy></button></div>
   </div>
 </section>
@@ -197,6 +196,6 @@
   <p>האתר משתמש בעוגיות (Cookies) כדי לשפר את חוויית הגלישה. המשך הגלישה באתר מהווה הסכמה לכך.</p>
   <div class="cookie-btns"><button class="ok">אישור</button><button class="no">דחייה</button></div>
 </div>
-<script src="js/main.js?v=20261224-133916"></script>
+<script src="js/main.js?v=20261224-154132"></script>
 </body>
 </html>

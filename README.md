@@ -5,6 +5,6 @@
 - אתר סטטי בלי התקנה: פותחים את `index.html`.
 - הטקסטים והתמונות מהמודעה של המקום: https://www.weekend.co.il/villas/etrog-villa
 - הטלפון והוואטסאפ נמצאים בראש הקובץ `js/main.js`, תחת `BIZ`.
-- משחק הוקי האוויר נמצא בסוף `js/main.js`. כל הציור שלו בקוד, בלי תמונות.
+- תוכנית החדרים המצוירת נמצאת ב-`index.html`, בתוך `.plan`. לחיצה על חדר פותחת את התמונות שלו (`data-open`).
 - האתר מסומן `noindex` ו-`robots.txt` חוסם מנועי חיפוש.
 - הגופנים: Young Serif ו-M PLUS 1p, ברישיון OFL (`fonts/LICENSE.txt`).
